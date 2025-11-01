@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PromptRefiner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🧠 PromptRefiner</h1>
+    <p>Refine your AI prompts for better results</p>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <textarea id="userPrompt" placeholder="Enter your raw prompt here..."></textarea>
+      <button onclick="refinePrompt()">Refine Prompt</button>
+    </section>
+
+    <section class="output-section">
+      <div>
+        <h2>Original Prompt</h2>
+        <p id="originalPrompt"></p>
+      </div>
+      <div>
+        <h2>Refined Prompt</h2>
+        <p id="refinedPrompt"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for prompt perfection</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
